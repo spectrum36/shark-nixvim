@@ -18,6 +18,19 @@ in
   plugins = {
     cmp = {
       enable = true;
+      cmdline = {
+        "/" = {
+          mapping.__raw = "cmp.mapping.preset.cmdline()";
+          sources = [ { name = "buffer"; } ];
+        };
+        ":" = {
+          mapping.__raw = "cmp.mapping.preset.cmdline()";
+          sources = [
+            { name = "path"; }
+            { name = "cmdline"; }
+          ];
+        };
+      };
       autoEnableSources = true;
       settings = {
         mapping = {
@@ -108,7 +121,6 @@ in
     };
 
     friendly-snippets.enable = true;
-
   };
   keymaps = lib.mkIf config.plugins.cmp.enable [
     {
