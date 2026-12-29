@@ -17,7 +17,7 @@ in
 {
   plugins = {
     cmp = {
-      enable = true;
+      enable = false;
       cmdline = {
         "/" = {
           mapping.__raw = "cmp.mapping.preset.cmdline()";
