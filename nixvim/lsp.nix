@@ -44,6 +44,9 @@
 
         #ts/js
         ts_ls.enable = true;
+
+        #nushell
+        nushell.enable = true;
       };
     };
   };
